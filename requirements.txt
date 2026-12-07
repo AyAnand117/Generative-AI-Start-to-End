@@ -1,3 +1,8 @@
+langchain-community
 langchain
-ipynbkernel
+langchain-text-splitters
+ipykernel
 python-dotenv
+pypdf
+beautifulsoup4
+lxml
