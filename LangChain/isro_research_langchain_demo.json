@@ -1,0 +1,1360 @@
+{
+  "dataset_title": "ISRO Research and Space Exploration — LangChain JSON Splitting Demonstration",
+  "dataset_version": "1.0",
+  "created_for": "Educational demonstration of LangChain JSONLoader and RecursiveJsonSplitter",
+  "language": "English",
+  "research_cutoff": "2026-12-04",
+  "description": "Structured educational compilation of major ISRO missions, instruments, research findings, data products, cross-cutting research themes and terminology.",
+  "scope_and_caveats": {
+    "not_official_database": true,
+    "description": "This is not an official ISRO database and is not exhaustive. Mission summaries are concise educational paraphrases of publicly documented information. Consult original mission publications, instrument papers and calibrated science archives for authoritative analysis.",
+    "evidence_guidance": "Distinguish direct in-situ measurements, remote-sensing observations, derived products, model-based interpretations and engineering demonstrations. A finding applies only within its stated coverage, calibration and uncertainty."
+  },
+  "missions": [
+    {
+      "mission_id": "CH1-2008",
+      "mission_name": "Chandrayaan-1",
+      "programme": "Lunar exploration",
+      "launch_date": "2008-10-22",
+      "mission_status": "Completed",
+      "mission_objectives": "Mapped lunar mineralogy and investigated water-related signatures, polar deposits and the lunar exosphere.",
+      "platform": {
+        "destination": "Moon",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "M3 imaging spectrometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Mini-SAR radar",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "HySI hyperspectral imager",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "SARA energetic neutral atom analyser",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "CHACE mass spectrometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "CH1-2008-F01",
+          "finding_text": "M3 detected widespread hydroxyl/water-related spectral signatures. This is a remote-sensing result, not evidence of liquid lakes.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CH1-2008-F02",
+          "finding_text": "Mini-SAR radar observations of some permanently shadowed polar craters were consistent with deposits that may include water ice.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CH1-2008-F03",
+          "finding_text": "CHACE measured constituents in the extremely tenuous lunar exosphere during the Moon Impact Probe descent.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "spectral cubes",
+        "radar observations",
+        "mineral maps",
+        "exosphere measurements",
+        "terrain imagery"
+      ],
+      "scientific_significance": "Chandrayaan-1 contributes to India's lunar exploration capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Chandrayaan-1",
+        "url": "https://www.isro.gov.in/Chandrayaan-1_science.html"
+      }
+    },
+    {
+      "mission_id": "CH2-2019",
+      "mission_name": "Chandrayaan-2 Orbiter",
+      "programme": "Lunar exploration",
+      "launch_date": "2019-07-22",
+      "mission_status": "Orbiter science continued; lander landing unsuccessful",
+      "mission_objectives": "Study lunar topography, mineralogy, elemental composition, polar regions and the exosphere.",
+      "platform": {
+        "destination": "Moon",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "Terrain Mapping Camera-2",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Imaging Infrared Spectrometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Dual Frequency Synthetic Aperture Radar",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Chandrayaan-2 Large Area Soft X-ray Spectrometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Solar X-ray Monitor",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "CH2-2019-F01",
+          "finding_text": "The orbiter continues to provide high-resolution observations of lunar morphology, composition and polar regions.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CH2-2019-F02",
+          "finding_text": "DFSAR dual-frequency radar observations support investigation of polar surface and subsurface properties; radar signatures require careful interpretation.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CH2-2019-F03",
+          "finding_text": "The mission illustrates that an orbiter can return substantial science even when a lander component does not achieve a soft landing.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "stereo terrain imagery",
+        "infrared spectra",
+        "radar data",
+        "X-ray fluorescence maps"
+      ],
+      "scientific_significance": "Chandrayaan-2 Orbiter contributes to India's lunar exploration capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Chandrayaan-2 Orbiter",
+        "url": "https://www.isro.gov.in/Chandrayaan2.html"
+      }
+    },
+    {
+      "mission_id": "CH3-2023",
+      "mission_name": "Chandrayaan-3",
+      "programme": "Lunar exploration",
+      "launch_date": "2023-07-14",
+      "mission_status": "Surface operations completed",
+      "mission_objectives": "Demonstrate a soft landing and rover mobility near the lunar south-polar region and perform in-situ science.",
+      "platform": {
+        "destination": "Moon",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "LIBS laser spectroscopy",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "APXS alpha-particle X-ray spectroscopy",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "ChaSTE thermal probe",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "ILSA seismic instrument",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "RAMBHA-LP Langmuir probe",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Laser Retroreflector Array",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "CH3-2023-F01",
+          "finding_text": "Pragyan's LIBS instrument detected sulphur in lunar soil near the landing site, along with several other elements. This is a local in-situ measurement.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CH3-2023-F02",
+          "finding_text": "APXS measured elemental abundances in local regolith; elemental abundance does not uniquely identify mineral phases.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CH3-2023-F03",
+          "finding_text": "ChaSTE measured the near-surface temperature profile and thermal properties of lunar soil.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CH3-2023-F04",
+          "finding_text": "RAMBHA-LP measured the near-surface plasma environment.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CH3-2023-F05",
+          "finding_text": "ILSA recorded vibrations and seismic signals; identifying individual signal sources requires careful analysis.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "LIBS spectra",
+        "APXS measurements",
+        "thermal profiles",
+        "plasma time series",
+        "seismic records",
+        "lander and rover images"
+      ],
+      "scientific_significance": "Chandrayaan-3 contributes to India's lunar exploration capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Chandrayaan-3",
+        "url": "https://www.isro.gov.in/ISRO_EN/Ch3_ScienceResults.html"
+      }
+    },
+    {
+      "mission_id": "MOM-2013",
+      "mission_name": "Mars Orbiter Mission (Mangalyaan)",
+      "programme": "Planetary exploration",
+      "launch_date": "2013-11-05",
+      "mission_status": "Mission completed; contact lost in 2022",
+      "mission_objectives": "Demonstrate interplanetary mission capability and study the Martian surface, atmosphere and exosphere.",
+      "platform": {
+        "destination": "Mars",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "Mars Colour Camera",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "MENCA neutral mass spectrometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Methane Sensor for Mars",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Thermal Infrared Imaging Spectrometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Lyman Alpha Photometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "MOM-2013-F01",
+          "finding_text": "MENCA measured neutral species in the Martian exosphere, including suprathermal argon.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "MOM-2013-F02",
+          "finding_text": "Mission observations have contributed to studies of upper-atmosphere behaviour and atmospheric escape, including during a global dust storm.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "MOM-2013-F03",
+          "finding_text": "Mars Colour Camera imagery has supported studies of atmospheric opacity and cloud features.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "colour images",
+        "exospheric composition",
+        "ultraviolet photometry",
+        "thermal infrared observations",
+        "atmospheric opacity products"
+      ],
+      "scientific_significance": "Mars Orbiter Mission (Mangalyaan) contributes to India's planetary exploration capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Mars Orbiter Mission (Mangalyaan)",
+        "url": "https://www.isro.gov.in/ISRO_EN/MarsOrbiterMissionSpacecraft.html"
+      }
+    },
+    {
+      "mission_id": "ADITYA-2023",
+      "mission_name": "Aditya-L1",
+      "programme": "Solar physics",
+      "launch_date": "2023-09-02",
+      "mission_status": "Science operations",
+      "mission_objectives": "Study the solar photosphere, chromosphere and corona, flares, coronal mass ejections, solar wind and interplanetary magnetic field.",
+      "platform": {
+        "destination": "Sun-Earth L1 region",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "VELC coronagraph",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "SUIT ultraviolet imager",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "SoLEXS soft X-ray spectrometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "HEL1OS hard X-ray spectrometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "ASPEX particle analyser",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "PAPA plasma analyser",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "magnetometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "ADITYA-2023-F01",
+          "finding_text": "HEL1OS has observed high-energy X-ray emission from solar flares.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "ADITYA-2023-F02",
+          "finding_text": "SUIT provides near-ultraviolet images of the solar disc and active regions.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "ADITYA-2023-F03",
+          "finding_text": "VELC observations are being used to investigate coronal mass ejection structure and evolution; individual case studies should not be generalised to all eruptions.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "ADITYA-2023-F04",
+          "finding_text": "ASPEX and PAPA measure solar-wind particles, while the magnetometer measures the interplanetary magnetic field near L1.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "coronagraph images and spectra",
+        "UV images",
+        "X-ray spectra",
+        "solar-wind distributions",
+        "magnetic-field time series"
+      ],
+      "scientific_significance": "Aditya-L1 contributes to India's solar physics capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Aditya-L1",
+        "url": "https://www.isro.gov.in/ISRO_EN/Aditya_L1.html"
+      }
+    },
+    {
+      "mission_id": "ASTROSAT-2015",
+      "mission_name": "AstroSat",
+      "programme": "Astronomy and astrophysics",
+      "launch_date": "2015-09-28",
+      "mission_status": "Science operations; subject to mission status",
+      "mission_objectives": "Observe cosmic sources in ultraviolet, visible and X-ray wavelengths using coordinated instruments.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "UVIT ultraviolet telescope",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "LAXPC large-area X-ray proportional counters",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "SXT soft X-ray telescope",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "CZTI hard X-ray imager and polarimeter",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "Scanning Sky Monitor",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "ASTROSAT-2015-F01",
+          "finding_text": "UVIT observations detected far-ultraviolet emission from the distant galaxy AUDFs01.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "ASTROSAT-2015-F02",
+          "finding_text": "UVIT observations of Andromeda identified large populations of ultraviolet sources and supported studies of young stellar populations.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "ASTROSAT-2015-F03",
+          "finding_text": "CZTI has contributed X-ray polarisation measurements of cosmic sources and gamma-ray bursts.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "ASTROSAT-2015-F04",
+          "finding_text": "AstroSat timing and spectral observations have been used to study accretion and variability in black-hole and neutron-star systems.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "UV images",
+        "X-ray light curves",
+        "X-ray spectra",
+        "polarisation measurements",
+        "source catalogues"
+      ],
+      "scientific_significance": "AstroSat contributes to India's astronomy and astrophysics capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: AstroSat",
+        "url": "https://www.isro.gov.in/Astrosat_Spacecraft.html"
+      }
+    },
+    {
+      "mission_id": "XPOSAT-2024",
+      "mission_name": "XPoSat",
+      "programme": "Astronomy and astrophysics",
+      "launch_date": "2024-01-01",
+      "mission_status": "Science operations",
+      "mission_objectives": "Measure X-ray polarisation and timing/spectral properties of bright cosmic X-ray sources.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "POLIX X-ray polarimeter",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "XSPECT spectroscopy and timing instrument",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "XPOSAT-2024-F01",
+          "finding_text": "POLIX provides dedicated X-ray polarisation measurements in the 8–30 keV range.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "XPOSAT-2024-F02",
+          "finding_text": "XSPECT supplies complementary X-ray spectroscopy and timing information in the 0.8–15 keV range.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "XPOSAT-2024-F03",
+          "finding_text": "Source-specific astrophysical discoveries require published analyses and adequate statistical significance.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "polarisation degree",
+        "polarisation angle",
+        "X-ray spectra",
+        "light curves",
+        "observation metadata"
+      ],
+      "scientific_significance": "XPoSat contributes to India's astronomy and astrophysics capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: XPoSat",
+        "url": "https://www.isro.gov.in/XPoSat.html"
+      }
+    },
+    {
+      "mission_id": "OCEANSAT",
+      "mission_name": "Oceansat series",
+      "programme": "Earth observation",
+      "launch_date": "1999-05-26",
+      "mission_status": "Multi-generation programme",
+      "mission_objectives": "Observe ocean colour and winds for marine ecosystem research, fisheries, weather and climate applications.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "Ocean Colour Monitor",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "OceanSat scatterometer payloads",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "OCEANSAT-F01",
+          "finding_text": "Ocean-colour observations support estimates of chlorophyll concentration and ocean productivity.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "OCEANSAT-F02",
+          "finding_text": "Scatterometer measurements provide broad-area ocean surface wind-vector observations.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "OCEANSAT-F03",
+          "finding_text": "Chlorophyll and wind products are derived geophysical estimates and require quality control and validation.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "ocean-colour imagery",
+        "chlorophyll products",
+        "wind vectors",
+        "quality flags"
+      ],
+      "scientific_significance": "Oceansat series contributes to India's earth observation capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Oceansat series",
+        "url": "https://www.isro.gov.in/EarthObservationSatellites.html"
+      }
+    },
+    {
+      "mission_id": "RESOURCESAT",
+      "mission_name": "Resourcesat series",
+      "programme": "Earth observation",
+      "launch_date": "2003-10-17",
+      "mission_status": "Multi-generation programme",
+      "mission_objectives": "Provide multispectral observations for agriculture, forestry, land-use and natural-resource management.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "LISS multispectral sensors",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "AWiFS wide-swath imager",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "RESOURCESAT-F01",
+          "finding_text": "Repeated multispectral imagery enables crop-condition assessment and vegetation-index analysis.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "RESOURCESAT-F02",
+          "finding_text": "Multi-date imagery supports mapping and monitoring of land-use and land-cover change.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "RESOURCESAT-F03",
+          "finding_text": "Crop and land-cover products require ground observations, seasonal context and classification validation.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "multispectral imagery",
+        "vegetation indices",
+        "land-cover maps",
+        "crop assessment products"
+      ],
+      "scientific_significance": "Resourcesat series contributes to India's earth observation capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Resourcesat series",
+        "url": "https://www.isro.gov.in/EarthObservationSatellites.html"
+      }
+    },
+    {
+      "mission_id": "CARTOSAT",
+      "mission_name": "Cartosat series",
+      "programme": "Earth observation",
+      "launch_date": "2005-05-05",
+      "mission_status": "Multi-generation programme",
+      "mission_objectives": "Acquire high-resolution optical and stereo imagery for mapping and planning.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "panchromatic cameras",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "stereo imaging cameras",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "CARTOSAT-F01",
+          "finding_text": "Stereo imagery supports digital elevation models and three-dimensional terrain mapping.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CARTOSAT-F02",
+          "finding_text": "High-resolution imagery supports mapping of urban growth, roads, infrastructure and land-use patterns.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "CARTOSAT-F03",
+          "finding_text": "Elevation accuracy depends on viewing geometry, ground control and processing.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "panchromatic images",
+        "stereo pairs",
+        "digital elevation models",
+        "orthorectified imagery"
+      ],
+      "scientific_significance": "Cartosat series contributes to India's earth observation capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Cartosat series",
+        "url": "https://www.isro.gov.in/EarthObservationSatellites.html"
+      }
+    },
+    {
+      "mission_id": "RISAT",
+      "mission_name": "RISAT series",
+      "programme": "Earth observation",
+      "launch_date": "2009-04-20",
+      "mission_status": "Multi-generation programme",
+      "mission_objectives": "Use synthetic aperture radar to observe land and surface features through cloud and in darkness.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "Synthetic Aperture Radar",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "RISAT-F01",
+          "finding_text": "SAR imagery enables observation through cloud cover and without sunlight, complementing optical satellite data.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "RISAT-F02",
+          "finding_text": "Radar time series can help delineate inundated areas during floods.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "RISAT-F03",
+          "finding_text": "Backscatter depends on surface roughness, moisture, geometry and vegetation.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "SAR amplitude imagery",
+        "polarimetric products where available",
+        "interferometric products where available",
+        "flood extent maps"
+      ],
+      "scientific_significance": "RISAT series contributes to India's earth observation capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: RISAT series",
+        "url": "https://www.isro.gov.in/EarthObservationSatellites.html"
+      }
+    },
+    {
+      "mission_id": "MEGHA-TROPIQUES",
+      "mission_name": "Megha-Tropiques",
+      "programme": "Atmospheric and climate science",
+      "launch_date": "2011-10-12",
+      "mission_status": "Mission science archive",
+      "mission_objectives": "Study the water and energy cycle in the tropical atmosphere through humidity, precipitation and radiation measurements.",
+      "platform": {
+        "destination": "Moon",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "MADRAS microwave radiometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "SAPHIR humidity sounder",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "ScaRaB broadband radiometer",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "MEGHA-TROPIQUES-F01",
+          "finding_text": "Observations of humidity, precipitation and radiation support analysis of tropical atmospheric processes.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "MEGHA-TROPIQUES-F02",
+          "finding_text": "Measurements support research into tropical convection and interactions between moisture, clouds and precipitation.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "MEGHA-TROPIQUES-F03",
+          "finding_text": "Climate conclusions require calibration, intercomparison and analysis across multiple datasets.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "humidity profiles",
+        "precipitation estimates",
+        "radiative fluxes",
+        "cloud and convection products"
+      ],
+      "scientific_significance": "Megha-Tropiques contributes to India's atmospheric and climate science capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Megha-Tropiques",
+        "url": "https://www.isro.gov.in/EarthObservationSatellites.html"
+      }
+    },
+    {
+      "mission_id": "SARAL",
+      "mission_name": "SARAL/AltiKa",
+      "programme": "Oceanography",
+      "launch_date": "2013-02-25",
+      "mission_status": "Mission science archive",
+      "mission_objectives": "Measure sea-surface height and related ocean parameters using radar altimetry.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "AltiKa Ka-band radar altimeter",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "ARGOS-3 data collection and relay",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "SARAL-F01",
+          "finding_text": "Altimeter observations support mapping of sea-level variability, ocean circulation and mesoscale features.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "SARAL-F02",
+          "finding_text": "Radar waveform information can support estimates of significant wave height and ocean wind speed.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "SARAL-F03",
+          "finding_text": "Sea-level trends require long-term calibration and cross-mission consistency.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "sea-surface height",
+        "wave height",
+        "wind speed",
+        "ocean waveform data"
+      ],
+      "scientific_significance": "SARAL/AltiKa contributes to India's oceanography capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: SARAL/AltiKa",
+        "url": "https://www.isro.gov.in/EarthObservationSatellites.html"
+      }
+    },
+    {
+      "mission_id": "INSAT-MET",
+      "mission_name": "INSAT meteorological satellite series",
+      "programme": "Meteorology",
+      "launch_date": "1982-04-10",
+      "mission_status": "Continuing multi-generation programme",
+      "mission_objectives": "Provide weather imaging and environmental observations for forecasting, cyclone monitoring and disaster management.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "visible and infrared imager",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "atmospheric sounder on equipped spacecraft",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "INSAT-MET-F01",
+          "finding_text": "Frequent geostationary imagery supports monitoring of cyclone formation, movement and cloud structure.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "INSAT-MET-F02",
+          "finding_text": "Visible and infrared channels provide repeated observations of cloud systems and atmospheric moisture.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "INSAT-MET-F03",
+          "finding_text": "Forecast tracks and intensity are products of meteorological analysis systems, not imagery alone.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "visible imagery",
+        "infrared imagery",
+        "water-vapour imagery",
+        "cloud products",
+        "atmospheric profiles"
+      ],
+      "scientific_significance": "INSAT meteorological satellite series contributes to India's meteorology capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: INSAT meteorological satellite series",
+        "url": "https://www.isro.gov.in/EarthObservationSatellites.html"
+      }
+    },
+    {
+      "mission_id": "SPADEX-2024",
+      "mission_name": "Space Docking Experiment (SpaDeX)",
+      "programme": "Space technology",
+      "launch_date": "2024-12-30",
+      "mission_status": "Docking demonstrations completed in 2025",
+      "mission_objectives": "Demonstrate autonomous rendezvous, docking, undocking and related technologies for complex orbital missions.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "relative navigation sensors",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "docking mechanism",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "power transfer interface",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "attitude and orbit determination systems",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "SPADEX-2024-F01",
+          "finding_text": "The two SpaDeX spacecraft achieved docking in January 2025.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "SPADEX-2024-F02",
+          "finding_text": "ISRO demonstrated undocking and a subsequent docking sequence in 2025.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "SPADEX-2024-F03",
+          "finding_text": "Power transfer between docked spacecraft was demonstrated, supporting future modular orbital infrastructure.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "SPADEX-2024-F04",
+          "finding_text": "These are engineering demonstrations, not astronomical discoveries; operational systems require mission-specific qualification.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "navigation telemetry",
+        "rendezvous sensor data",
+        "docking event logs",
+        "power transfer telemetry"
+      ],
+      "scientific_significance": "Space Docking Experiment (SpaDeX) contributes to India's space technology capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Space Docking Experiment (SpaDeX)",
+        "url": "https://www.isro.gov.in/mission_SpaDeX.html"
+      }
+    },
+    {
+      "mission_id": "GAGANYAAN",
+      "mission_name": "Gaganyaan human spaceflight programme",
+      "programme": "Human spaceflight",
+      "launch_date": null,
+      "mission_status": "Development and test programme",
+      "mission_objectives": "Develop the capability to send Indian crew members to low Earth orbit and return them safely.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "crew module",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "service module",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "crew escape system",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "human-rated launch vehicle systems",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "GAGANYAAN-F01",
+          "finding_text": "The programme develops and tests launch, crew-module, crew-escape, life-support and recovery systems.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "GAGANYAAN-F02",
+          "finding_text": "Development and test milestones are not equivalent to completion of a crewed mission.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "flight test telemetry",
+        "crew-module environmental data",
+        "abort-system test data",
+        "re-entry and recovery measurements"
+      ],
+      "scientific_significance": "Gaganyaan human spaceflight programme contributes to India's human spaceflight capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: Gaganyaan human spaceflight programme",
+        "url": "https://www.isro.gov.in/Gaganyaan.html"
+      }
+    },
+    {
+      "mission_id": "POEM-DEX",
+      "mission_name": "POEM platform and Dust Experiment",
+      "programme": "In-orbit experiments",
+      "launch_date": "2023-12-01",
+      "mission_status": "Experiment completed",
+      "mission_objectives": "Use the PSLV Orbital Experimental Module to operate hosted payloads after the primary launch mission.",
+      "platform": {
+        "destination": "Earth orbit",
+        "mission_type": "See mission_name and mission objectives; consult official mission page for exact orbital parameters."
+      },
+      "payloads": [
+        {
+          "payload_name": "Dust Experiment impact sensor",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        },
+        {
+          "payload_name": "POEM platform housekeeping systems",
+          "role": "Instrument or spacecraft subsystem contributing to the mission's science or technology objectives."
+        }
+      ],
+      "research_findings": [
+        {
+          "finding_id": "POEM-DEX-F01",
+          "finding_text": "DEX recorded impact-like signals during its operation on POEM, demonstrating an approach for detecting small particles in orbit.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        },
+        {
+          "finding_id": "POEM-DEX-F02",
+          "finding_text": "Signal interpretation and particle characterisation require instrument calibration and analysis.",
+          "evidence_class": "Observation, measurement, derived product or technology demonstration as described in the finding.",
+          "scientific_caveat": "Interpret within the instrument's coverage, calibration, measurement uncertainty and published analysis."
+        }
+      ],
+      "data_products": [
+        "impact event time series",
+        "sensor telemetry",
+        "platform housekeeping data"
+      ],
+      "scientific_significance": "POEM platform and Dust Experiment contributes to India's in-orbit experiments capability and creates observations, measurements or technology demonstrations for further research.",
+      "official_reference": {
+        "title": "ISRO official information: POEM platform and Dust Experiment",
+        "url": "https://www.isro.gov.in/"
+      }
+    }
+  ],
+  "cross_cutting_research_topics": [
+    {
+      "topic_id": "TOP-LUNAR-WATER",
+      "title": "Water and hydroxyl on the Moon",
+      "related_missions": [
+        "CH1-2008",
+        "CH2-2019"
+      ],
+      "overview": "Orbital spectroscopy and radar observations indicate water-related species and possible ice deposits in selected lunar environments.",
+      "research_questions": [
+        "How does hydration vary with latitude and local time?",
+        "What fraction is hydroxyl versus molecular water?",
+        "How deep are volatile deposits?",
+        "How do solar-wind interactions and impact gardening affect hydration?"
+      ],
+      "evidence_types": [
+        "spectral absorption",
+        "radar backscatter",
+        "laboratory analogue studies"
+      ],
+      "cautions": [
+        "Do not equate hydroxyl signatures with liquid water.",
+        "Remote-sensing retrievals depend on viewing geometry and thermal correction."
+      ]
+    },
+    {
+      "topic_id": "TOP-LUNAR-GEOLOGY",
+      "title": "Lunar regolith and crustal composition",
+      "related_missions": [
+        "CH1-2008",
+        "CH2-2019",
+        "CH3-2023"
+      ],
+      "overview": "Orbital and in-situ measurements constrain elemental composition, mineralogy and geological evolution of lunar terrain.",
+      "research_questions": [
+        "How representative are local landing-site measurements?",
+        "How did impact basins redistribute deep material?",
+        "How variable is regolith chemistry across geological units?"
+      ],
+      "evidence_types": [
+        "LIBS spectra",
+        "APXS elemental abundances",
+        "X-ray fluorescence",
+        "hyperspectral imagery"
+      ],
+      "cautions": [
+        "Elemental abundance does not uniquely identify a mineral.",
+        "A rover samples a limited area."
+      ]
+    },
+    {
+      "topic_id": "TOP-MARS-ATMOSPHERE",
+      "title": "Mars atmosphere and atmospheric escape",
+      "related_missions": [
+        "MOM-2013"
+      ],
+      "overview": "Measurements of the Martian upper atmosphere help constrain composition, solar interaction and loss of volatiles to space.",
+      "research_questions": [
+        "How does atmospheric escape vary with solar activity?",
+        "What role do dust storms play in upper-atmosphere heating?",
+        "How has atmospheric loss changed over Martian history?"
+      ],
+      "evidence_types": [
+        "mass spectrometry",
+        "ultraviolet photometry",
+        "orbital imaging"
+      ],
+      "cautions": [
+        "A single orbit or season cannot represent all Martian conditions.",
+        "Escape estimates require coupled physical models."
+      ]
+    },
+    {
+      "topic_id": "TOP-CORONA",
+      "title": "Solar corona and coronal mass ejections",
+      "related_missions": [
+        "ADITYA-2023"
+      ],
+      "overview": "The solar corona is the hot outer atmosphere of the Sun. Coronal mass ejections carry magnetised plasma into interplanetary space and can drive space-weather disturbances.",
+      "research_questions": [
+        "How is coronal plasma heated?",
+        "How do magnetic structures initiate eruptions?",
+        "What controls CME direction, speed and expansion?",
+        "How can observations improve arrival-time estimates?"
+      ],
+      "evidence_types": [
+        "coronagraph imaging",
+        "spectroscopy",
+        "X-ray observations",
+        "in-situ plasma and magnetic-field measurements"
+      ],
+      "cautions": [
+        "A CME observed near the Sun may evolve before reaching Earth.",
+        "Space-weather forecasting remains probabilistic."
+      ]
+    },
+    {
+      "topic_id": "TOP-HIGH-ENERGY",
+      "title": "High-energy astrophysics and compact objects",
+      "related_missions": [
+        "ASTROSAT-2015",
+        "XPOSAT-2024"
+      ],
+      "overview": "X-ray observations probe hot plasma, accretion flows and extreme magnetic fields around black holes, neutron stars and other energetic sources.",
+      "research_questions": [
+        "How does matter behave near event horizons?",
+        "What geometries produce observed polarisation?",
+        "How do neutron-star magnetic fields shape emission?",
+        "What mechanisms power gamma-ray bursts?"
+      ],
+      "evidence_types": [
+        "X-ray spectra",
+        "light curves",
+        "polarisation measurements",
+        "multi-wavelength follow-up"
+      ],
+      "cautions": [
+        "Astrophysical parameters are often model-dependent.",
+        "Polarisation claims require statistical and instrument-systematics checks."
+      ]
+    },
+    {
+      "topic_id": "TOP-EARTH-OBS",
+      "title": "Earth observation and natural-resource monitoring",
+      "related_missions": [
+        "OCEANSAT",
+        "RESOURCESAT",
+        "CARTOSAT",
+        "RISAT"
+      ],
+      "overview": "Satellite observations provide repeated measurements of land, vegetation, oceans and surface change for research and operational services.",
+      "research_questions": [
+        "How are land cover and vegetation changing?",
+        "How can satellite products improve crop and water estimates?",
+        "How can radar and optical data be combined for disaster response?"
+      ],
+      "evidence_types": [
+        "multispectral imagery",
+        "SAR backscatter",
+        "stereo elevation",
+        "ocean-colour products"
+      ],
+      "cautions": [
+        "Derived products require ground validation.",
+        "Sensor and processing changes can affect long-term time series."
+      ]
+    },
+    {
+      "topic_id": "TOP-ATMOSPHERE",
+      "title": "Tropical atmosphere and water-energy cycle",
+      "related_missions": [
+        "MEGHA-TROPIQUES",
+        "INSAT-MET"
+      ],
+      "overview": "Atmospheric observations of humidity, precipitation, cloud and radiation help researchers understand tropical weather and climate processes.",
+      "research_questions": [
+        "How does moisture transport affect monsoon rainfall?",
+        "How do convective systems redistribute energy?",
+        "How can satellite data improve numerical weather prediction?"
+      ],
+      "evidence_types": [
+        "microwave humidity profiles",
+        "precipitation estimates",
+        "infrared imagery",
+        "radiative flux measurements"
+      ],
+      "cautions": [
+        "Retrieval algorithms have uncertainty and regional limitations.",
+        "Climate trends require long, stable and calibrated records."
+      ]
+    },
+    {
+      "topic_id": "TOP-ORBITAL-INFRA",
+      "title": "Orbital infrastructure and in-space operations",
+      "related_missions": [
+        "SPADEX-2024",
+        "GAGANYAAN",
+        "POEM-DEX"
+      ],
+      "overview": "Rendezvous, docking, crew safety and hosted orbital experiments build capabilities needed for complex missions and future orbital infrastructure.",
+      "research_questions": [
+        "How can autonomous docking be made robust?",
+        "What standards enable modular spacecraft?",
+        "How can orbital servicing reduce mission cost and debris?"
+      ],
+      "evidence_types": [
+        "flight telemetry",
+        "rendezvous sensor records",
+        "test reports",
+        "in-orbit demonstrations"
+      ],
+      "cautions": [
+        "Technology demonstrations are not routine operational capability.",
+        "Human spaceflight systems require extensive qualification and safety verification."
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Apogee",
+      "definition": "The point in an orbit farthest from the body being orbited."
+    },
+    {
+      "term": "Perigee",
+      "definition": "The point in an Earth orbit closest to Earth."
+    },
+    {
+      "term": "Exosphere",
+      "definition": "The extremely tenuous outer region of an atmosphere."
+    },
+    {
+      "term": "Regolith",
+      "definition": "Loose fragmented material covering solid rock on a planetary or lunar surface."
+    },
+    {
+      "term": "Spectroscopy",
+      "definition": "The study of how matter emits, absorbs or scatters electromagnetic radiation as a function of wavelength or energy."
+    },
+    {
+      "term": "Synthetic Aperture Radar",
+      "definition": "An active microwave imaging technique that synthesises a large antenna aperture using platform motion."
+    },
+    {
+      "term": "Coronal Mass Ejection",
+      "definition": "A large eruption of magnetised plasma from the Sun's corona into interplanetary space."
+    },
+    {
+      "term": "Polarimetry",
+      "definition": "Measurement of the polarisation properties of electromagnetic radiation."
+    },
+    {
+      "term": "In-situ measurement",
+      "definition": "A measurement made directly at the location being studied rather than remotely."
+    },
+    {
+      "term": "Remote sensing",
+      "definition": "Acquisition of information about an object or area without direct physical contact."
+    },
+    {
+      "term": "Sun-synchronous orbit",
+      "definition": "A near-polar orbit designed so a satellite passes over a location at approximately the same local solar time."
+    },
+    {
+      "term": "Geostationary orbit",
+      "definition": "An equatorial circular orbit in which a satellite appears fixed over one longitude."
+    },
+    {
+      "term": "L1 point",
+      "definition": "The first Sun-Earth Lagrange point, a useful region for continuous solar observation."
+    },
+    {
+      "term": "Digital Elevation Model",
+      "definition": "A gridded representation of terrain elevation derived from measurements such as stereo imagery or radar."
+    },
+    {
+      "term": "X-ray polarisation",
+      "definition": "An orientation property of X-ray electromagnetic waves that can constrain emission geometry and magnetic fields."
+    }
+  ],
+  "recommended_metadata_fields": [
+    "mission_id",
+    "mission_name",
+    "programme",
+    "mission_status",
+    "finding_id",
+    "evidence_class",
+    "research_cutoff"
+  ],
+  "langchain_splitter_exercises": {
+    "json_loader_jq_schema_examples": [
+      ".missions[]",
+      ".missions[].research_findings[]",
+      ".cross_cutting_research_topics[]",
+      ".glossary[]"
+    ],
+    "exercise_1": "Load each mission object as a separate Document and inspect metadata.",
+    "exercise_2": "Extract research_findings so each Document contains one finding and its evidence caveat.",
+    "exercise_3": "Use RecursiveJsonSplitter to split nested mission objects while preserving valid JSON.",
+    "exercise_4": "Compare chunk sizes and inspect whether payload names, finding text and caveats remain together.",
+    "exercise_5": "Attach mission_id, mission_name and programme as metadata before embedding."
+  },
+  "official_reference_portals": [
+    {
+      "name": "ISRO",
+      "url": "https://www.isro.gov.in/"
+    },
+    {
+      "name": "ISRO Space Science Research",
+      "url": "https://www.isro.gov.in/ISRO_EN/Science.html"
+    },
+    {
+      "name": "Indian Space Science Data Centre",
+      "url": "https://www.issdc.gov.in/"
+    },
+    {
+      "name": "Chandrayaan-3 science results",
+      "url": "https://www.isro.gov.in/ISRO_EN/Ch3_ScienceResults.html"
+    },
+    {
+      "name": "Aditya-L1",
+      "url": "https://www.isro.gov.in/ISRO_EN/Aditya_L1.html"
+    },
+    {
+      "name": "AstroSat",
+      "url": "https://www.isro.gov.in/Astrosat_Spacecraft.html"
+    },
+    {
+      "name": "XPoSat",
+      "url": "https://www.isro.gov.in/XPoSat.html"
+    },
+    {
+      "name": "Earth observation satellites",
+      "url": "https://www.isro.gov.in/EarthObservationSatellites.html"
+    },
+    {
+      "name": "SpaDeX",
+      "url": "https://www.isro.gov.in/mission_SpaDeX.html"
+    }
+  ]
+}
