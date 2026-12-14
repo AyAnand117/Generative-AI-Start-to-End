@@ -1,8 +1,10 @@
 langchain-community
 langchain
 langchain-text-splitters
+langchain-ollama
 ipykernel
 python-dotenv
 pypdf
 beautifulsoup4
 lxml
+chromadb
