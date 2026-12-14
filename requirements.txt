@@ -2,9 +2,13 @@ langchain-community
 langchain
 langchain-text-splitters
 langchain-ollama
+ipywidgets
 ipykernel
 python-dotenv
 pypdf
 beautifulsoup4
 lxml
 chromadb
+sentence_transformers
+langchain_huggingface
+
