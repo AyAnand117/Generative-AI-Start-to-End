@@ -15,3 +15,4 @@ faiss-cpu
 chromadb
 langchain-chroma
 langchain-google-genai
+langchain-classic
